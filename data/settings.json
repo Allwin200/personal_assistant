@@ -1,0 +1,10 @@
+{
+  "voice_rate": 150,
+  "voice_volume": 0.9,
+  "voice_gender": "male",
+  "wake_word": "hey jarvis",
+  "default_city": "New York",
+  "news_country": "us",
+  "auto_start": false,
+  "language": "en-US"
+}
